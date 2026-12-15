@@ -2122,5 +2122,905 @@
     "type": "A1型题",
     "difficulty": "中等",
     "knowledge": "熟悉"
+  },
+  {
+    "id": 119,
+    "question": "下列指标中哪一项能够反映右心室的前负荷变化？",
+    "options": [
+      "A.平均主动脉压",
+      "B.肺动脉楔压",
+      "C.右心室舒张末期压力",
+      "D.左心室舒张末期压力",
+      "E.心输出量"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 120,
+    "question": "左心衰时心功能变化应为下列哪一项？",
+    "options": [
+      "A.CI、EF、LVEDP均降低，RVEDP正常，PAWP升高",
+      "B.CI、EF降低，LVEDP、PAWP升高，RVEDP正常",
+      "C.CI降低，EF、LVEDP、PAWP升高，RVEDP正常",
+      "D.CI、EF、LVEDP、RVEDP升高，PAWP降低",
+      "E.CI、EF、LVEDP、RVEDP降低，PAWP升高"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 121,
+    "question": "下列指标中哪项能够反映左心室的后负荷变化？",
+    "options": [
+      "A.中心静脉压",
+      "B.平均主动脉压",
+      "C.肺动脉楔压",
+      "D.肺总阻力",
+      "E.左心室舒张末期压力"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 122,
+    "question": "下列哪项指标能够反映左心室的前负荷变化？",
+    "options": [
+      "A.心输出量",
+      "B.中心静脉压",
+      "C.平均动脉压",
+      "D.肺动脉楔压（PAWP）",
+      "E.Vmax"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 123,
+    "question": "下列指标中哪一项能够反映右心室的后负荷变化？",
+    "options": [
+      "A.平均主动脉压",
+      "B.右心室舒张末压",
+      "C.中心静脉压",
+      "D.肺动脉楔压",
+      "E.肺动脉压"
+    ],
+    "answer": "E",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 124,
+    "question": "心力衰竭后，机体发生的变化中哪项不正确？",
+    "options": [
+      "A.心输出量下降",
+      "B.心脏指数下降",
+      "C.心肌顺应性下降",
+      "D.心室舒张末期容积减少，压力下降",
+      "E.静脉淤血、静脉压升高"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 125,
+    "question": "心脏前负荷增加可发生于下列哪一种情况？",
+    "options": [
+      "A.肺动脉瓣狭窄",
+      "B.主动脉瓣狭窄",
+      "C.高血压",
+      "D.肺栓塞",
+      "E.严重贫血"
+    ],
+    "answer": "E",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 126,
+    "question": "下述哪项原因不会引起高输出量性心力衰竭？",
+    "options": [
+      "A.甲亢",
+      "B.贫血",
+      "C.VitB1缺乏",
+      "D.动静脉瘘",
+      "E.二尖瓣狭窄"
+    ],
+    "answer": "E",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 127,
+    "question": "机体体循环静脉压增高的最常见原因是？",
+    "options": [
+      "A.血栓阻塞静脉腔",
+      "B.肿瘤转移到静脉",
+      "C.瘢痕压迫静脉壁",
+      "D.右心衰竭",
+      "E.左心衰竭"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 128,
+    "question": "端坐呼吸发病机制中下列哪项属于不可能？",
+    "options": [
+      "A.平卧时回心血量增多",
+      "B.平卧时心脏指数增加",
+      "C.平卧时水肿液易于入血",
+      "D.平卧时胸腔容积变小",
+      "E.睡眠中神经反射敏感性降低"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 129,
+    "question": "容量负荷过度损害心功能的机制，下述哪项是不可能的？",
+    "options": [
+      "A.容易发生心室过度扩张",
+      "B.心室壁静息张力增加",
+      "C.心肌氧耗量增加",
+      "D.心输出量增加",
+      "E.呼吸困难"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 130,
+    "question": "下列疾病中哪一项不引起高输出量性心衰？",
+    "options": [
+      "A.甲亢",
+      "B.贫血",
+      "C.心肌病",
+      "D.维生素B1缺乏",
+      "E.动-静脉瘘"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 131,
+    "question": "下列哪一种疾病可引起高输出量型心力衰竭？",
+    "options": [
+      "A.风湿性二尖瓣闭锁不全",
+      "B.病毒性心肌炎",
+      "C.维生素B1缺乏",
+      "D.高血压性心脏病",
+      "E.冠心病心肌梗塞"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 132,
+    "question": "下述哪一种疾病易发生心脏离心性肥大？",
+    "options": [
+      "A.高血压病",
+      "B.肺源性心脏病",
+      "C.风湿性二尖瓣狭窄",
+      "D.风湿性二尖瓣闭锁不全",
+      "E.冠心病心肌梗塞"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 133,
+    "question": "高输出量性心衰病人血流动力学特点是？",
+    "options": [
+      "A.心衰时心输出量比心衰前有所升高，高于正常",
+      "B.心衰时心输出量比心衰前有所降低，但高于正常",
+      "C.心衰时心输出量比心衰前有所升高，但低于正常",
+      "D.心衰时心输出量比心衰前有所降低，但低于正常",
+      "E.以上都不对"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 134,
+    "question": "心力衰竭发生过程中的心肌细胞凋亡与下列哪项因素无关？",
+    "options": [
+      "A.线粒体功能异常",
+      "B.氧化应激",
+      "C.钙稳态失调",
+      "D.细胞因子",
+      "E.心肌纤维化"
+    ],
+    "answer": "E",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 135,
+    "question": "下列哪项可用于判断心功能不全的严重程度？",
+    "options": [
+      "A.发病的缓急",
+      "B.休息和负荷情况下的症状和体征",
+      "C.左心衰竭还是右心衰竭",
+      "D.病因是压力负荷过度还是容量负荷过度",
+      "E.心输出量是否低于正常水平"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 136,
+    "question": "贫血引起心衰的机制主要为？",
+    "options": [
+      "A.心肌能量生成障碍",
+      "B.心肌能量利用障碍",
+      "C.兴奋-收缩偶联障碍",
+      "D.心肌收缩蛋白破坏",
+      "E.心肌能量储存障碍"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 137,
+    "question": "Which of the following conditions matches this description: The heart is unable to pump its required amount of blood (more blood enters the heart from the veins than leaves through the arteries)?",
+    "options": [
+      "A.Heart attack",
+      "B.Acute myocardial infarction",
+      "C.Congestive heart failure",
+      "D.Hypertension",
+      "E.Coronary artery disease"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 138,
+    "question": "维生素B1缺乏引起心衰的机制主要是？",
+    "options": [
+      "A.心肌能量生成障碍",
+      "B.心肌能量利用障碍",
+      "C.兴奋-收缩偶联障碍",
+      "D.心肌收缩蛋白破坏",
+      "E.心肌能量储存障碍"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 139,
+    "question": "能反映左心室前负荷变化的指标是？",
+    "options": [
+      "A.心输出量",
+      "B.中心静脉压",
+      "C.平均主动脉压",
+      "D.肺动脉楔压（PAWP）",
+      "E.Vmax"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 140,
+    "question": "下列疾病何种可能出现低输出量性心力衰竭？",
+    "options": [
+      "A.贫血",
+      "B.维生素B1缺乏",
+      "C.甲亢",
+      "D.高血压性心脏病",
+      "E.A-V瘘"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 141,
+    "question": "下列疾病中最易发生离心性心肌肥大的疾病是？",
+    "options": [
+      "A.高血压病",
+      "B.主动脉瓣关闭不全",
+      "C.主动脉瓣狭窄",
+      "D.肺动脉高压",
+      "E.以上都不对"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 142,
+    "question": "心肌串联性增生的主要原因是？",
+    "options": [
+      "A.心肌能量代谢障碍",
+      "B.心肌兴奋-收缩偶联障碍",
+      "C.心脏后负荷长期过重",
+      "D.心脏前负荷长期过重",
+      "E.心肌结构破坏"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 143,
+    "question": "最能反映心泵功能降低的指标是？",
+    "options": [
+      "A.主动脉压下降",
+      "B.心输出量减少",
+      "C.心率加快",
+      "D.心肌最大收缩速度下降",
+      "E.心室dp/dtmax减小"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 144,
+    "question": "发生心衰后，下列哪项指标恢复到正常水平，肾泌尿功能才能恢复正常？",
+    "options": [
+      "A.心输出量",
+      "B.左室舒张末期压力",
+      "C.右室舒张末期压力",
+      "D.中心静脉压",
+      "E.细胞外液容量"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 145,
+    "question": "低输出量性心衰时，下列何种变化是不可能发生的？",
+    "options": [
+      "A.外周血管阻力下降",
+      "B.心肌收缩力减弱",
+      "C.心室残余血量增加",
+      "D.循环时间延长",
+      "E.休息时心率加快"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 146,
+    "question": "在同时条件下，右心衰较之左心衰心输出量减少更显著的原因是？",
+    "options": [
+      "A.肺循环有较大的顺应性",
+      "B.体循环有较大的顺应性",
+      "C.左心射血阻力较大",
+      "D.右心射血阻力较大",
+      "E.右心回心血量较多"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 147,
+    "question": "夜间阵发性呼吸困难发生的主要机制是？",
+    "options": [
+      "A.平卧位时回心血量增多",
+      "B.平卧位时水肿液不易入血",
+      "C.迷走神经紧张性降低",
+      "D.神经反射敏感性增高",
+      "E.夜间周围血管紧张性增高"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 148,
+    "question": "明显的右心功能不全患者，不可能出现的检查结果是？",
+    "options": [
+      "A.尿内蛋白质（+）",
+      "B.全身性水肿",
+      "C.尿内尿胆原（+）",
+      "D.肺淤血症候群",
+      "E.踝部水肿"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 149,
+    "question": "慢性心衰时，机体最有效的代偿方式是？",
+    "options": [
+      "A.心率加快",
+      "B.心肌肥大",
+      "C.心室扩张，增强心收缩力",
+      "D.血液红细胞增多",
+      "E.水钠潴留使血容量增多"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 150,
+    "question": "下列哪一种疾病伴有左心室后负荷加重？",
+    "options": [
+      "A.甲亢",
+      "B.高血压病",
+      "C.肺动脉高压",
+      "D.心室间隔缺损",
+      "E.心肌炎"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 151,
+    "question": "下列哪一种疾病伴有左心室前负荷明显加重？",
+    "options": [
+      "A.主动脉瓣关闭不全",
+      "B.心肌梗塞",
+      "C.高血压病",
+      "D.心肌炎",
+      "E.肥厚性心肌病"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 152,
+    "question": "心肌顺应性降低主要是通过下述何种因素使心泵功能降低的？",
+    "options": [
+      "A.心肌的收缩功能降低",
+      "B.心肌的耗氧量增加",
+      "C.心肌各部分的功能不能协同进行",
+      "D.心肌的充盈和舒张功能降低",
+      "E.以上都不对"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 153,
+    "question": "心力衰竭患者端坐体位可减轻肺淤血的机制正确的是？",
+    "options": [
+      "A.端坐时迷走神经相对兴奋",
+      "B.端坐时部分血流因重力关系转移到躯体下半部",
+      "C.端坐时膈肌位置相对低",
+      "D.端坐位可增加水肿液的吸收",
+      "E.端坐时中枢神经系统相对抑制"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 154,
+    "question": "关于心功能不全的病因不正确的是？",
+    "options": [
+      "A.心肌收缩性增加",
+      "B.心肌收缩性降低",
+      "C.容量负荷过度",
+      "D.压力负荷过度",
+      "E.心室舒张及充盈受限"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 155,
+    "question": "关于心力衰竭的描述不正确的是？",
+    "options": [
+      "A.可由心律失常引起",
+      "B.可由心肌梗死引起",
+      "C.患者可有舒张功能降低",
+      "D.患者心输出量可减少",
+      "E.患者血容量多减少"
+    ],
+    "answer": "E",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 156,
+    "question": "心力衰竭临床表现产生的病理生理基础是？",
+    "options": [
+      "A.压力负荷过重",
+      "B.容量负荷过重",
+      "C.心输出量不足和血液回流障碍",
+      "D.心肌能量代谢障碍",
+      "E.心肌梗死"
+    ],
+    "answer": "C",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 157,
+    "question": "关于心力衰竭时心肌收缩成分减少和排列改变不正确的是？",
+    "options": [
+      "A.心肌细胞坏死",
+      "B.心肌细胞凋亡",
+      "C.肥大心肌收缩成分相对减少",
+      "D.肥大心肌收缩成分相对增加",
+      "E.心肌排列改变"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 158,
+    "question": "心肌肌浆网Ca2+摄取能力下降的后果是？",
+    "options": [
+      "A.心肌收缩性明显增加",
+      "B.心肌不能充分舒张",
+      "C.心肌能量产生障碍",
+      "D.心肌能量利用障碍",
+      "E.肌钙蛋白与Ca2+结合障碍"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 159,
+    "question": "不是引起高输出量性心力衰竭的原因？",
+    "options": [
+      "A.甲状腺功能亢进",
+      "B.严重贫血",
+      "C.维生素B1缺乏症",
+      "D.高血压病",
+      "E.动静脉瘘"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 160,
+    "question": "心脏压力负荷过重的常见原因是？",
+    "options": [
+      "A.肺动脉高压",
+      "B.室间隔缺损",
+      "C.甲状腺功能亢进",
+      "D.动-静脉瘘",
+      "E.心肌病"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 161,
+    "question": "下列哪种因素可导致左心室后负荷过度？",
+    "options": [
+      "A.肺循环阻力增加",
+      "B.体循环阻力增加",
+      "C.回心血量增加",
+      "D.主动脉瓣关闭不全",
+      "E.二尖瓣关闭不全"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 162,
+    "question": "低输出量性心力衰竭常见于？",
+    "options": [
+      "A.动-静脉瘘",
+      "B.室间隔缺损",
+      "C.甲状腺机能亢进",
+      "D.冠心病",
+      "E.慢性贫血"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 163,
+    "question": "属于心脏负荷过重的是？",
+    "options": [
+      "A.心肌炎",
+      "B.心肌病",
+      "C.心肌缺血",
+      "D.室间隔缺损",
+      "E.心肌梗死"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 164,
+    "question": "心脏压力负荷过重的常见原因是？",
+    "options": [
+      "A.肺动脉高压",
+      "B.室间隔缺损",
+      "C.甲状腺功能亢进",
+      "D.动-静脉瘘",
+      "E.心肌病"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 165,
+    "question": "低输出量性心力衰竭常见于？",
+    "options": [
+      "A.动-静脉瘘",
+      "B.心脏瓣膜性疾病",
+      "C.甲状腺机能亢进",
+      "D.妊娠",
+      "E.慢性贫血"
+    ],
+    "answer": "B",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 166,
+    "question": "下面关于中心静脉压的叙述哪项不正确？",
+    "options": [
+      "A.指右心房和腔静脉的压力",
+      "B.可用来监控输液的速度",
+      "C.可用来监控输液的总量",
+      "D.可以反映右室舒张末期压力",
+      "E.可以反映左室舒张末期压力"
+    ],
+    "answer": "E",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 167,
+    "question": "下述哪一因素不是慢性心力衰竭时引起血容量增加的原因？",
+    "options": [
+      "A.儿茶酚胺增多",
+      "B.肾素分泌增多",
+      "C.血管紧张素Ⅱ增多",
+      "D.前列腺素E2产生增多",
+      "E.心房肽分泌减少"
+    ],
+    "answer": "D",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
+  },
+  {
+    "id": 168,
+    "question": "慢性心力衰竭时引起血容量增加的原因有？",
+    "options": [
+      "A.交感神经兴奋",
+      "B.肾素分泌减少",
+      "C.血管紧张素Ⅱ减少",
+      "D.前列腺素E2产生增多",
+      "E.心房肽分泌增加"
+    ],
+    "answer": "A",
+    "analysis": "",
+    "subject": "病理生理学",
+    "chapter": "心功能不全",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握"
   }
 ]
