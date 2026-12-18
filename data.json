@@ -4912,5 +4912,3299 @@
     "type": "B1型题",
     "difficulty": "中等",
     "knowledge": "掌握"
+  },
+  {
+    "question": "短链脂肪酸指",
+    "options": [
+      "A. ２C～８Ｃ",
+      "B. ２C～４Ｃ",
+      "C. ４C～１２Ｃ",
+      "D. ４C～８Ｃ",
+      "E. ２C～１２Ｃ"
+    ],
+    "answer": "B",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "了解",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 274
+  },
+  {
+    "question": "中长链脂肪酸是",
+    "options": [
+      "A. 4C～12C",
+      "B. 5C～12C",
+      "C. 4C～10C",
+      "D. 6C～10C",
+      "E. 6C～12C"
+    ],
+    "answer": "A",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "了解",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 275
+  },
+  {
+    "question": "羟苯乙醇胺的生成过程是",
+    "options": [
+      "A. 酪氨酸羧化",
+      "B. 酪氨酸脱羧",
+      "C. 酪氨酸先羧化后羟化",
+      "D. 酪氨酸先脱羧后羟化",
+      "E. 酪氨酸先羟化后脱羧"
+    ],
+    "answer": "D",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "了解",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 276
+  },
+  {
+    "question": "肝性脑病时，脑内γ-氨基丁酸主要来源于",
+    "options": [
+      "A. 肝脏产生增多",
+      "B. 脑内谷氨酸脱羧",
+      "C. 肠道细菌分解产生",
+      "D. 肌肉释放",
+      "E. 肝内精氨酸代谢产生"
+    ],
+    "answer": "B",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "了解",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 277
+  },
+  {
+    "question": "肝性脑病时，γ-氨基丁酸（GABA）增多，对突触后膜上受体的影响是",
+    "options": [
+      "A. 向上调节，受体增多",
+      "B. 向上调节，受体减少",
+      "C. 向下调节，受体减少",
+      "D. 向下调节，受体增多",
+      "E. 向上调节，受体不变"
+    ],
+    "answer": "A",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "了解",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 278
+  },
+  {
+    "question": "肝功能不全是指",
+    "options": [
+      "A. 出现黄疸",
+      "B. 出现低血糖症",
+      "C. 出现低白蛋白血症",
+      "D. 存在肝炎病毒感染的免疫学检测证据",
+      "E. 发生肝病后出现其功能不全的临床综合征"
+    ],
+    "answer": "E",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "了解",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 279
+  },
+  {
+    "question": "肝功能障碍时血浆中支链氨基酸与芳香族氨基酸之比值可降至",
+    "options": [
+      "A. 0.6-0.8",
+      "B. 0.6-0.9",
+      "C. 0.6-1.2",
+      "D. 0.6-1.0",
+      "E. 0.6-1.1"
+    ],
+    "answer": "C",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "了解",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 280
+  },
+  {
+    "question": "神经细胞内苯丙氨酸浓度升高时会出现 芳香族氨基酸脱羧酶活性 酪氨酸羟化酶活性",
+    "options": [
+      "A. ↑ ↑",
+      "B. ↓ ↓",
+      "C. ↑ ↓",
+      "D. ↓ ↑",
+      "E. 不变 ↑"
+    ],
+    "answer": "C",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "了解",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 281
+  },
+  {
+    "question": "引起内源性肝性脑病的主要原因是",
+    "options": [
+      "A. 肝胆系统疾患",
+      "B. 门脉性肝硬化",
+      "C. 晚期血吸虫病",
+      "D. 暴发性肝炎",
+      "E. 胆囊炎"
+    ],
+    "answer": "D",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "熟悉",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 282
+  },
+  {
+    "question": "肝性脑病是",
+    "options": [
+      "A. 继发于严重肝疾病的一种中枢神经系统器质性疾病",
+      "B. 严重肝脏功能障碍时患者发生的神经精神异常的综合征",
+      "C. 血氨增高使中枢神经系统功能和结构受损的结果",
+      "D. 中枢兴奋性神经递质增多，导致神经细胞代谢紊乱的结果",
+      "E. 以上都对"
+    ],
+    "answer": "B",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 283
+  },
+  {
+    "question": "肝硬化患者诱发肝性脑病的因素中，下列哪项除外",
+    "options": [
+      "A. 高钾血症",
+      "B. 消化道出血",
+      "C. 碱中毒",
+      "D. 氮质血症",
+      "E. 便秘"
+    ],
+    "answer": "A",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 284
+  },
+  {
+    "question": "假性神经递质在肝性脑病中的作用是",
+    "options": [
+      "A. 替代乙酰胆碱",
+      "B. 替代谷氨酰胺",
+      "C. 增强γ-氨基丁酸的作用",
+      "D. 替代去甲肾上腺素",
+      "E. 替代谷氨酰胺"
+    ],
+    "answer": "D",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 285
+  },
+  {
+    "question": "清除血中芳香族氨基酸的主要器官是",
+    "options": [
+      "A. 肠道上皮细胞",
+      "B. 肌肉组织",
+      "C. 肾脏",
+      "D. 神经组织",
+      "E. 肝脏"
+    ],
+    "answer": "E",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 286
+  },
+  {
+    "question": "肝性脑病时芳香族氨基酸入脑增多的机制是",
+    "options": [
+      "A. 血氨浓度增加",
+      "B. 芳香族脂肪酸增加",
+      "C. 血脑屏障破坏",
+      "D. 血硫醇含量增多",
+      "E. 血支链氨基酸减少"
+    ],
+    "answer": "E",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 287
+  },
+  {
+    "question": "肝性脑病病人血液中支链氨基酸浓度降低的机制是",
+    "options": [
+      "A. 支链氨基酸合成蛋白质增多",
+      "B. 支链氨基酸经肠道排出增多",
+      "C. 经肾脏排出支链氨基酸增多",
+      "D. 肌肉等组织摄取、分解、利用支链氨基酸增多",
+      "E. 支链氨基酸进入中枢神经系统脑组织增多"
+    ],
+    "answer": "D",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 288
+  },
+  {
+    "question": "肝性脑病时血浆氨基酸比例失常表现为",
+    "options": [
+      "A. 芳香族氨基酸升高，支链氨基酸升高，其比值升高",
+      "B. 芳香族氨基酸下降，支链氨基酸升高，其比值下降",
+      "C. 芳香族氨基酸升高，支链氨基酸下降，其比值升高",
+      "D. 芳香族氨基酸不变，支链氨基酸下降，其比值升高",
+      "E. 芳香族氨基酸升高，支链氨基酸不变，其比值升高"
+    ],
+    "answer": "C",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 289
+  },
+  {
+    "question": "氨中毒患者脑内能量产生减少的的主要机制是",
+    "options": [
+      "A. 鸟氨酸循环障碍",
+      "B. 三羧酸循环障碍",
+      "C. 磷酸肌酸分解障碍",
+      "D. 脂肪氧化障碍",
+      "E. 氨基酸利用障碍"
+    ],
+    "answer": "B",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 290
+  },
+  {
+    "question": "肝性脑病时，胰岛素和胰高血糖素的变化是",
+    "options": [
+      "A. 胰岛素升高，胰高血糖素升高，胰岛素与胰高血糖素的比值下降",
+      "B. 胰岛素升高，胰高血糖素升高，胰岛素与胰高血糖素的比值升高",
+      "C. 胰岛素升高，胰高血糖素降低，胰岛素与胰高血糖素的比值升高",
+      "D. 胰岛素升高，胰高血糖素不变，胰岛素与胰高血糖素的比值升高",
+      "E. 胰岛素升高，胰高血糖素下降，胰岛素与胰高血糖素的比值升高"
+    ],
+    "answer": "A",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 291
+  },
+  {
+    "question": "假性神经递质引起意识障碍的机制是",
+    "options": [
+      "A. 取代乙酰胆碱的作用",
+      "B. 抑制多巴胺合成",
+      "C. 抑制去甲肾上腺素合成",
+      "D. 具有直接的中枢抑制作用",
+      "E. 取代去甲肾上腺素的作用"
+    ],
+    "answer": "E",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 292
+  },
+  {
+    "question": "肝性脑病时的假性神经递质是指",
+    "options": [
+      "A. 苯乙胺和酪胺",
+      "B. 苯乙胺和苯乙醇胺",
+      "C. 酪胺和苯乙醇胺",
+      "D. 多巴胺和苯乙醇胺",
+      "E. 苯乙醇胺和羟苯乙醇胺"
+    ],
+    "answer": "E",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 293
+  },
+  {
+    "question": "下列哪种情况不会引起血氨的升高",
+    "options": [
+      "A. 肝功能不全时鸟氨酸循环障碍",
+      "B. 肌肉活动增强",
+      "C. 肠道细菌繁殖，蛋白质分解增强",
+      "D. 酸中毒",
+      "E. 以上全不是"
+    ],
+    "answer": "D",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 294
+  },
+  {
+    "question": "下列哪项不是肝性脑病时血氨升高的原因",
+    "options": [
+      "A. 肠道细菌生长活跃",
+      "B. 肠腔内尿素浓度增多",
+      "C. 肠蠕动增强",
+      "D. 尿pH升高",
+      "E. 肌肉活动增强"
+    ],
+    "answer": "C",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 295
+  },
+  {
+    "question": "肝性脑病患者应用肠道抗生素的目的是",
+    "options": [
+      "A. 抑制肠道细菌而减少氨产生和吸收",
+      "B. 防止胃肠道感染",
+      "C. 预防肝胆系统感染",
+      "D. 抑制肠道对氨的吸收",
+      "E. 防止腹水感染"
+    ],
+    "answer": "A",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 296
+  },
+  {
+    "question": "血浆氨基酸失衡学说中所说的芳香族氨基酸包括",
+    "options": [
+      "A. 亮氨酸、异亮氨酸和缬氨酸",
+      "B. 苯丙氨酸、酪氨酸和色氨酸",
+      "C. 亮氨酸、缬氨酸和色氨酸",
+      "D. 异亮氨酸、色氨酸和缬氨酸",
+      "E. 苯丙氨酸和异亮氨酸"
+    ],
+    "answer": "B",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 297
+  },
+  {
+    "question": "血氨升高引起肝性脑病的主要机制是",
+    "options": [
+      "A. 使谷氨酸产生过多",
+      "B. 使乙酰胆碱产生过多",
+      "C. 干扰脑组织的能量代谢",
+      "D. 使脑干网状结构不能正常活动",
+      "E. 使去甲肾上腺素作用减弱"
+    ],
+    "answer": "C",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 298
+  },
+  {
+    "question": "肝功能不全时常见的并发症为：--原题库",
+    "options": [
+      "A. 肺梗塞",
+      "B. 脑病",
+      "C. 心肌梗塞",
+      "D. 红细胞增多症",
+      "E. 脾破裂。"
+    ],
+    "answer": "B",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 299
+  },
+  {
+    "question": "引起肝性脑病发病机制的学说中，不存在哪一种学说？",
+    "options": [
+      "A. 氨中毒学说",
+      "B. 假性神经递质学说",
+      "C. 血浆氨基酸失衡学说",
+      "D. GABA学说",
+      "E. 矫枉失衡学说"
+    ],
+    "answer": "E",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 300
+  },
+  {
+    "question": "肝功能严重损害时血中芳香族氨基酸含量增加的机制是",
+    "options": [
+      "A. 芳香族氨基酸合成加速",
+      "B. 芳香族氨基酸异生增多",
+      "C. 芳香族氨基酸排出减少",
+      "D. 芳香族氨基酸分解减少",
+      "E. 芳香族氨基酸利用减少"
+    ],
+    "answer": "D",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 301
+  },
+  {
+    "question": "肝性脑病时，血中可出现的变化有",
+    "options": [
+      "A. BCAA↓，AAA↓",
+      "B. BCAA↑，AAA↑",
+      "C. BCAA↑，AAA↓",
+      "D. BCAA↓，AAA↑",
+      "E. BCAA正常，AAA↓"
+    ],
+    "answer": "D",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 302
+  },
+  {
+    "question": "肝性脑病的正确概念是",
+    "options": [
+      "A. 严重肝病并发脑水肿",
+      "B. 严重肝病所致的昏迷",
+      "C. 严重肝病所致的神经症状",
+      "D. 严重肝病所致的精神紊乱性疾病",
+      "E. 严重肝病所致的精神神经综合征"
+    ],
+    "answer": "E",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 303
+  },
+  {
+    "question": "下列哪种措施可减少肠内氨生成",
+    "options": [
+      "A. 利尿剂",
+      "B. 给氧",
+      "C. 酸灌肠",
+      "D. 输液",
+      "E. 补碱"
+    ],
+    "answer": "C",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 304
+  },
+  {
+    "question": "肝性脑病时胰岛素水平增高，使血浆支链氨基酸降低的机制是",
+    "options": [
+      "A. 促进支链氨基酸合成蛋白质",
+      "B. 促进肌肉等组织对支链氨基酸的摄取和分解",
+      "C. 使支链氨基酸生成减少",
+      "D. 使支链氨基酸由肾排泄增加",
+      "E. 以上都不对"
+    ],
+    "answer": "B",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 305
+  },
+  {
+    "question": "肝性脑病时血氨增高最主要的原因是",
+    "options": [
+      "A. 肠道细菌过度繁殖",
+      "B. 蛋白质摄入过多，使产氨明显增加",
+      "C. 肾脏产NH3增多",
+      "D. 肾脏对尿素的排泄障碍",
+      "E. 肝脏的尿素合成功能障碍，使清除氨的能力显著降低"
+    ],
+    "answer": "E",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 306
+  },
+  {
+    "question": "Among the following liver functions, which dysfunction is the major reason for hepatic coma？",
+    "options": [
+      "A. Processing of nutrients.",
+      "B. Synthesis of plasma proteins.",
+      "C. Detoxification and metabolism of endogenous and exogenous substances.",
+      "D. Immunologic function.",
+      "E. None of the above"
+    ],
+    "answer": "C",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 307
+  },
+  {
+    "question": "下列关于氨的排泄哪项是错误的？",
+    "options": [
+      "A. 肾以NH4+形式排出氨",
+      "B. 很少量氨由皮肤排出",
+      "C. 极少量氨以尿素形式由肾排出",
+      "D. 极少量氨经呼吸由肺排泄",
+      "E. 少量氨由粪便排出"
+    ],
+    "answer": "C",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 308
+  },
+  {
+    "question": "严重肝病时，氨清除不足的主要原因是",
+    "options": [
+      "A. 谷氨酰胺合成障碍",
+      "B. 尿素合成障碍",
+      "C. 乙酰胆碱合成障碍",
+      "D. 谷氨酸合成障碍",
+      "E. γ--氨基丁酸合成障碍"
+    ],
+    "answer": "B",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 309
+  },
+  {
+    "question": "肝硬化病人血氨增高的常见诱因是",
+    "options": [
+      "A. 胃肠运动增强",
+      "B. 胃肠道出血",
+      "C. 肠道内细菌活动减弱",
+      "D. 脂肪摄入减少",
+      "E. 糖类摄入增多"
+    ],
+    "answer": "B",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 310
+  },
+  {
+    "question": "肝性脑病使血浆氨基酸比例失常表现为 芳香族氨基酸 支链氨基酸",
+    "options": [
+      "A. ↑ ↑",
+      "B. ↓ ↑",
+      "C. ↑ ↓",
+      "D. 正常 ↑",
+      "E. ↓ ↓"
+    ],
+    "answer": "C",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 311
+  },
+  {
+    "question": "下述哪一物质不是促进肝性脑病发生的神经毒质？",
+    "options": [
+      "A. 硫醇",
+      "B. 胺类",
+      "C. 短链脂肪酸",
+      "D. 酚类",
+      "E. 多巴胺"
+    ],
+    "answer": "E",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 312
+  },
+  {
+    "question": "根据γ-氨基丁酸学说，应采取下列哪种方法治疗肝性脑病",
+    "options": [
+      "A. 应用左旋多巴",
+      "B. 应用巴比妥",
+      "C. 应用苯二氮卓受体拮抗剂",
+      "D. 注射支链氨基酸",
+      "E. 口服乳果糖"
+    ],
+    "answer": "C",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 313
+  },
+  {
+    "question": "关于肝性脑病下面哪一项不正确",
+    "options": [
+      "A. 可口服乳果糖治疗",
+      "B. 可补充芳香族氨基酸治疗",
+      "C. 血氨增高与尿素合成减少有关",
+      "D. 可口服抗菌素抑制肠道细菌丛生",
+      "E. 应限制蛋白质摄入"
+    ],
+    "answer": "B",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 314
+  },
+  {
+    "question": "临床上应用乳果糖治疗肝性脑病的理论依据是",
+    "options": [
+      "A. 氨中毒学说",
+      "B. 假性神经递质学说",
+      "C. 氨基酸失衡学说",
+      "D. GABA学说",
+      "E. 综合学说"
+    ],
+    "answer": "A",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 315
+  },
+  {
+    "question": "应用左旋多巴治疗肝性脑病的机制是",
+    "options": [
+      "A. 降低血氨",
+      "B. 入脑后可形成正常神经递质",
+      "C. 促进支链氨基酸进入脑组织",
+      "D. 减少芳香族氨基酸进入脑组织",
+      "E. 促进脑氨的清除"
+    ],
+    "answer": "B",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 316
+  },
+  {
+    "question": "乳果糖治疗肝性脑病的机理是",
+    "options": [
+      "A. 抑制肌肉产NH3",
+      "B. 抑制肠道产NH3和对NH3的吸收",
+      "C. 抑制肾产NH3和促进NH3向原尿分泌",
+      "D. 加强鸟氨酸循环，促进尿素合成",
+      "E. 减少假性神经递质的产生"
+    ],
+    "answer": "B",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 317
+  },
+  {
+    "question": "不属于能引起严重肝脏疾病的是",
+    "options": [
+      "A. 维生素C缺乏",
+      "B. 酒精中毒",
+      "C. 严重药物中毒",
+      "D. 肝炎病毒感染",
+      "E. 免疫损伤"
+    ],
+    "answer": "A",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 318
+  },
+  {
+    "question": "脑组织内氨增多可使脑内神经递质不发生",
+    "options": [
+      "A. 谷氨酸减少",
+      "B. 乙酰胆碱减少",
+      "C. γ-氨基丁酸增多",
+      "D. 谷氨酰胺增多",
+      "E. 5-羟色胺减少"
+    ],
+    "answer": "E",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 319
+  },
+  {
+    "question": "有关肝性脑病的神经精神症状的描述哪项是错误的？",
+    "options": [
+      "A. 轻微性格和行为改变",
+      "B. 睡眠障碍和行为失常",
+      "C. 精神错乱",
+      "D. 最后阶段可出现昏迷",
+      "E. 发病早期就出现昏迷表现，故临床上常称肝昏迷"
+    ],
+    "answer": "E",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 320
+  },
+  {
+    "question": "肝性脑病患者，一般情况下",
+    "options": [
+      "A. 内源性肝性脑病多为慢性肝性脑病",
+      "B. 外源性肝性脑病多为急性肝性脑病",
+      "C. 内源性肝性脑病多为急性肝性脑病",
+      "D. 内源性肝性脑病即可为急性、也可为慢性肝性脑病",
+      "E. 以上都对"
+    ],
+    "answer": "C",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 321
+  },
+  {
+    "question": "下列哪一种不是中枢神经系统内的真性神经递质？",
+    "options": [
+      "A. 去甲肾上腺素",
+      "B. 多巴胺",
+      "C. 肾上腺素",
+      "D. 谷氨酸",
+      "E. γ-氨基丁酸"
+    ],
+    "answer": "C",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 322
+  },
+  {
+    "question": "根据γ-氨基丁酸学说，应采取下列哪种方法治疗肝性脑病",
+    "options": [
+      "A. 应用左旋多巴",
+      "B. 应用巴比妥",
+      "C. 应用苯二氮卓受体拮抗剂",
+      "D. 注射支链氨基酸",
+      "E. 口服乳果糖"
+    ],
+    "answer": "C",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 323
+  },
+  {
+    "question": "关于肝性脑病下面哪一项不正确",
+    "options": [
+      "A. 可口服乳果糖治疗",
+      "B. 可补充芳香族氨基酸治疗",
+      "C. 血氨增高与尿素合成减少有关",
+      "D. 可口服抗菌素抑制肠道细菌丛生",
+      "E. 应限制蛋白质摄入"
+    ],
+    "answer": "B",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 324
+  },
+  {
+    "question": "临床上应用乳果糖治疗肝性脑病的理论依据是",
+    "options": [
+      "A. 氨中毒学说",
+      "B. 假性神经递质学说",
+      "C. 氨基酸失衡学说",
+      "D. GABA学说",
+      "E. 综合学说"
+    ],
+    "answer": "A",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 325
+  },
+  {
+    "question": "应用左旋多巴治疗肝性脑病的机制是",
+    "options": [
+      "A. 降低血氨",
+      "B. 入脑后可形成正常神经递质",
+      "C. 促进支链氨基酸进入脑组织",
+      "D. 减少芳香族氨基酸进入脑组织",
+      "E. 促进脑氨的清除"
+    ],
+    "answer": "B",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 326
+  },
+  {
+    "question": "乳果糖治疗肝性脑病的机理是",
+    "options": [
+      "A. 抑制肌肉产NH3",
+      "B. 抑制肠道产NH3和对NH3的吸收",
+      "C. 抑制肾产NH3和促进NH3向原尿分泌",
+      "D. 加强鸟氨酸循环，促进尿素合成",
+      "E. 减少假性神经递质的产生"
+    ],
+    "answer": "B",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 327
+  },
+  {
+    "question": "不属于能引起严重肝脏疾病的是",
+    "options": [
+      "A. 维生素C缺乏",
+      "B. 酒精中毒",
+      "C. 严重药物中毒",
+      "D. 肝炎病毒感染",
+      "E. 免疫损伤"
+    ],
+    "answer": "A",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 328
+  },
+  {
+    "question": "脑组织内氨增多可使脑内神经递质不发生",
+    "options": [
+      "A. 谷氨酸减少",
+      "B. 乙酰胆碱减少",
+      "C. γ-氨基丁酸增多",
+      "D. 谷氨酰胺增多",
+      "E. 5-羟色胺减少"
+    ],
+    "answer": "E",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 329
+  },
+  {
+    "question": "有关肝性脑病的神经精神症状的描述哪项是错误的？",
+    "options": [
+      "A. 轻微性格和行为改变",
+      "B. 睡眠障碍和行为失常",
+      "C. 精神错乱",
+      "D. 最后阶段可出现昏迷",
+      "E. 发病早期就出现昏迷表现，故临床上常称肝昏迷"
+    ],
+    "answer": "E",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 330
+  },
+  {
+    "question": "肝性脑病患者，一般情况下",
+    "options": [
+      "A. 内源性肝性脑病多为慢性肝性脑病",
+      "B. 外源性肝性脑病多为急性肝性脑病",
+      "C. 内源性肝性脑病多为急性肝性脑病",
+      "D. 内源性肝性脑病即可为急性、也可为慢性肝性脑病",
+      "E. 以上都对"
+    ],
+    "answer": "C",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 331
+  },
+  {
+    "question": "下列哪一种不是中枢神经系统内的真性神经递质？",
+    "options": [
+      "A. 去甲肾上腺素",
+      "B. 多巴胺",
+      "C. 肾上腺素",
+      "D. 谷氨酸",
+      "E. γ-氨基丁酸"
+    ],
+    "answer": "C",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 332
+  },
+  {
+    "question": "脑组织内氨增多可使脑内神经递质发生如下变化",
+    "options": [
+      "A. 谷氨酸减少",
+      "B. 乙酰胆碱增多",
+      "C. γ-氨基丁酸减少",
+      "D. 谷氨酰胺减少",
+      "E. 以上都对"
+    ],
+    "answer": "A",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 333
+  },
+  {
+    "question": "严重肝脏病患者脑内异常增多的苯乙醇胺和羟苯乙醇胺的毒性作用是",
+    "options": [
+      "A. 对抗乙酰胆碱",
+      "B. 阻碍三羧酸循环",
+      "C. 抑制糖酵解",
+      "D. 降低谷氨酸和天门冬氨酸",
+      "E. 干扰去甲肾上腺素和多巴胺的功能"
+    ],
+    "answer": "E",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 334
+  },
+  {
+    "question": "正常人血浆中支链氨基酸与芳香族氨基酸之比值接近",
+    "options": [
+      "A. 1-1.5",
+      "B. 2-2.5",
+      "C. 3-3.5",
+      "D. 4-4.5",
+      "E. 5-5.5"
+    ],
+    "answer": "C",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 335
+  },
+  {
+    "question": "肝性脑病时胰岛素水平增高，使血浆支链氨基酸降低的机制是",
+    "options": [
+      "A. 促进支链氨基酸合成蛋白质",
+      "B. 促进肌肉等组织对支链氨基酸的摄取和分解",
+      "C. 使支链氨基酸生成减少",
+      "D. 使支链氨基酸由肾排泄增加",
+      "E. 以上都不对"
+    ],
+    "answer": "B",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 336
+  },
+  {
+    "question": "5-羟色胺在肝性脑病发病中的作用是",
+    "options": [
+      "A. 对抗乙酰胆碱",
+      "B. 对抗多巴胺",
+      "C. 对抗去甲肾上腺素",
+      "D. 替代多巴胺",
+      "E. 替代去甲肾上腺素"
+    ],
+    "answer": "E",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 337
+  },
+  {
+    "question": "γ-氨基丁酸使下列哪一种离子向神经元内流而使其呈超极化状态",
+    "options": [
+      "A. Na+",
+      "B. K+",
+      "C. Ca2+",
+      "D. HCO3-",
+      "E. Cl-"
+    ],
+    "answer": "E",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 338
+  },
+  {
+    "question": "关于氨中毒学说不正确的是",
+    "options": [
+      "A. 血氨增高与尿素合成减少有关",
+      "B. 血氨增高与肠道产氨增加有关",
+      "C. 血氨增高与肾产氨增加有关",
+      "D. 氨对脑内神经递质没有影响",
+      "E. 血氨增高与侧支循环的建立有关"
+    ],
+    "answer": "D",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 339
+  },
+  {
+    "question": "肝性脑病患者血液中的芳香族氨基酸含量增多的毒性影响是使",
+    "options": [
+      "A. 支链氨基酸浓度减少",
+      "B. γ-氨基丁酸生成增多",
+      "C. ATP减少",
+      "D. 假性神经递质增多",
+      "E. 真性神经递质减少"
+    ],
+    "answer": "D",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 340
+  },
+  {
+    "question": "脑内芳香族氨基酸含量增多的毒性作用是",
+    "options": [
+      "A. ATP生成减少",
+      "B. 乙酰胆碱生成减少",
+      "C. γ-氨基丁酸生成增多",
+      "D. 多巴胺生成减少",
+      "E. 苯乙醇胺生成增多"
+    ],
+    "answer": "E",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 341
+  },
+  {
+    "question": "肝性脑病时，脑内芳香族氨基酸增多产生的毒性影响是",
+    "options": [
+      "A. 使酪氨酸代谢增强和产生兴奋性递质增多",
+      "B. 使假性神经递质↑",
+      "C. 使假性神经递质和真性递质都增加",
+      "D. 使神经细胞通透性增高",
+      "E. 使神经细胞的能量代谢发生障碍"
+    ],
+    "answer": "B",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 342
+  },
+  {
+    "question": "严重肝性脑病患者脑内氨基酸的变化往往是",
+    "options": [
+      "A. 支链氨基酸减少，芳香族氨基酸增多",
+      "B. 支链氨基酸增多，芳香族氨基酸减少",
+      "C. 支链氨基酸减少，芳香族氨基酸减少",
+      "D. 支链氨基酸增多，芳香族氨基酸增多",
+      "E. 不确定"
+    ],
+    "answer": "A",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 343
+  },
+  {
+    "question": "假性神经递质羟苯乙醇胺与下列哪种神经递质化学结构相似",
+    "options": [
+      "A. 5-羟色胺",
+      "B. 乙酰胆碱",
+      "C. 去甲肾上腺素",
+      "D. γ-氨基丁酸",
+      "E. 谷氨酰胺"
+    ],
+    "answer": "C",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 344
+  },
+  {
+    "question": "假性神经递质的毒性作用是",
+    "options": [
+      "A. 对抗乙酰胆碱",
+      "B. 干扰去甲肾上腺素和多巴胺的功能",
+      "C. 阻碍三羧酸循环",
+      "D. 抑制糖酵解",
+      "E. 引起碱中毒"
+    ],
+    "answer": "B",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 345
+  },
+  {
+    "question": "假性神经递质引起肝性脑病的机制是",
+    "options": [
+      "A. 干扰脑的能量代谢",
+      "B. 使脑细胞产生抑制性突触后电位",
+      "C. 与正常递质竞争受体，但其效应远较正常递质弱",
+      "D. 促进血浆氨基酸失衡",
+      "E. 干扰脑细胞膜的功能"
+    ],
+    "answer": "C",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 346
+  },
+  {
+    "question": "γ-氨基丁酸的毒性作用是",
+    "options": [
+      "A. 引起Cl-内流增多",
+      "B. 引起K+内流增多",
+      "C. 引起Na+内流增多",
+      "D. 引起Ca2+内流增多",
+      "E. 引起Mg2+内流增多"
+    ],
+    "answer": "A",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 347
+  },
+  {
+    "question": "下述诱发肝性脑病的因素中最常见的是",
+    "options": [
+      "A. 消化道出血",
+      "B. 利尿剂使用不当",
+      "C. 便秘",
+      "D. 感染",
+      "E. 尿毒症"
+    ],
+    "answer": "A",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 348
+  },
+  {
+    "question": "下面哪一项治疗不是针对的氨中毒学说",
+    "options": [
+      "A. 口服乳果糖",
+      "B. 限制蛋白质摄入",
+      "C. 弱酸灌肠",
+      "D. 口服抗菌素抑制肠道细菌丛生",
+      "E. 补充支链氨基酸"
+    ],
+    "answer": "E",
+    "type": "A1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 349
+  },
+  {
+    "question": "下列关于血氨的说法哪一项是正确的？",
+    "options": [
+      "A. 是指血液内的NH4＋浓度",
+      "B. 是指血液内的NH3浓度",
+      "C. 是指血液内的NH4＋、NH3和NH2浓度的总和",
+      "D. 是指血液内的NH4＋、和NH3浓度的总和",
+      "E. 绝大部分以NH3形式存在"
+    ],
+    "answer": "D",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "了解",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 350
+  },
+  {
+    "question": "内源性肝性脑病是指",
+    "options": [
+      "A. 遗传性肝脏疾病引起的脑病",
+      "B. 门脉性肝硬化引起的脑病",
+      "C. 慢性复发性肝性脑病",
+      "D. 胆汁在肝内淤积引起的脑病",
+      "E. 广泛肝细胞坏死引起的脑病"
+    ],
+    "answer": "E",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "了解",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 351
+  },
+  {
+    "question": "外源性肝性脑病是指",
+    "options": [
+      "A. 肝硬化出现门-体分流后出现的脑病",
+      "B. 同时患有肝脏和中枢神经系统疾病时出现的脑病",
+      "C. 急性暴发性肝衰引起的脑病",
+      "D. 由肝癌脑转移引起的脑病",
+      "E. 由肝炎病毒侵袭脑组织引起的脑病"
+    ],
+    "answer": "A",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "了解",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 352
+  },
+  {
+    "question": "在“假性神经递质学说\"中，催化底物生成假性神经递质的酶是",
+    "options": [
+      "A. 特异性β-羟化酶",
+      "B. 非特异性β-羟化酶",
+      "C. 特异性氨基转移酶",
+      "D. 非特异性氨基转移酶",
+      "E. 以上都不是"
+    ],
+    "answer": "B",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "了解",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 353
+  },
+  {
+    "question": "引起外源性肝性脑病的主要原因是",
+    "options": [
+      "A. 暴发性肝炎",
+      "B. 药物中毒",
+      "C. 门脉性肝硬变",
+      "D. 胆囊炎",
+      "E. 肝癌"
+    ],
+    "answer": "C",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "熟悉",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 354
+  },
+  {
+    "question": "下列哪项不是肝性脑病常见的诱因",
+    "options": [
+      "A. 上消化道出血",
+      "B. 酸中毒",
+      "C. 便秘",
+      "D. 感染",
+      "E. 酗酒"
+    ],
+    "answer": "B",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 355
+  },
+  {
+    "question": "严重肝硬化病人，食大量肉后最可能出现下列哪种情况",
+    "options": [
+      "A. 尿内出现蛋白",
+      "B. 脂肪肝",
+      "C. 呕吐",
+      "D. 昏迷",
+      "E. 高蛋白血症"
+    ],
+    "answer": "D",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 356
+  },
+  {
+    "question": "下列哪种措施可使血氨降低",
+    "options": [
+      "A. 慎用催眠、麻醉、镇静药",
+      "B. 左旋多巴",
+      "C. 高支链氨基酸溶液",
+      "D. 胰岛素",
+      "E. 新霉素"
+    ],
+    "answer": "E",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 357
+  },
+  {
+    "question": "肝性脑病时出现扑翼样震颤的机制是",
+    "options": [
+      "A. 氨对脑组织的毒性作用",
+      "B. 脑内γ-氨基丁酸減少",
+      "C. 脑内谷氨酸和天门冬氨酸减少",
+      "D. 假性神经递质取代多巴胺的作用",
+      "E. 脑内乙酰胆碱合成明显增加"
+    ],
+    "answer": "D",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 358
+  },
+  {
+    "question": "肝性脑病时，血芳香族氨基酸增多的危害是",
+    "options": [
+      "A. 支链氨基酸浓度减少",
+      "B. 能量物质减少",
+      "C. 引起酸中毒",
+      "D. 羟苯乙醇胺增多",
+      "E. 二羟苯丙氨酸增多"
+    ],
+    "answer": "D",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 359
+  },
+  {
+    "question": "应用左旋多巴治疗肝性脑病的病理生理学基础是",
+    "options": [
+      "A. 对抗氨中毒，改善脑内能量代谢",
+      "B. 与芳香族氨基酸竟争性进入脑内",
+      "C. 促进支链氨基酸通过血脑屏障",
+      "D. 增加正常神经递质形成",
+      "E. 抑制假性神经递质形成"
+    ],
+    "answer": "D",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 360
+  },
+  {
+    "question": "下列何种因素不引起血氨升高",
+    "options": [
+      "A. 肠道pH>5.0",
+      "B. 消化道出血",
+      "C. 原尿pH降低",
+      "D. 门－体静脉吻合术",
+      "E. 尿素合成障碍"
+    ],
+    "answer": "C",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 361
+  },
+  {
+    "question": "门体静脉吻合术后，血氨主要来自",
+    "options": [
+      "A. 肝脏合成尿素不足",
+      "B. 肠道氨直接进入体循环",
+      "C. 肌肉产氨增加",
+      "D. 尿pH降低，氨吸收入血增多",
+      "E. 肾脏氨排出减少"
+    ],
+    "answer": "B",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 362
+  },
+  {
+    "question": "胃肠道内妨碍氨吸收的主要因素是",
+    "options": [
+      "A. 胆汁分泌减少",
+      "B. 蛋白质摄入减少",
+      "C. 肠道细菌受抑制",
+      "D. 血液中尿素浓度下降",
+      "E. 肠内pH小于5.0"
+    ],
+    "answer": "E",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 363
+  },
+  {
+    "question": "色氨酸在肝性脑病发病中的作用是",
+    "options": [
+      "A. 对抗去甲肾上腺素",
+      "B. 对抗乙酰胆碱",
+      "C. 直接抑制中枢神经系统",
+      "D. 直接兴奋中枢神经系统",
+      "E. 转变为5-羟色胺"
+    ],
+    "answer": "E",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 364
+  },
+  {
+    "question": "关于肝性脑病以下说法中，哪一种是错误的",
+    "options": [
+      "A. 血氨可刺激呼吸，导致呼吸性碱中毒",
+      "B. 肝功能严重障碍时，尿素合成障碍以致血氨升高",
+      "C. 血氨增高对肝性脑病的发生发展起重要作用",
+      "D. 脑内抑制性神经递质减少",
+      "E. 部分患者病理生理基础是肝功能衰竭和门体静脉之间侧支循环的建立"
+    ],
+    "answer": "D",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 365
+  },
+  {
+    "question": "原尿pH增高时，下列哪一项是正确的",
+    "options": [
+      "A. NH4+随尿排出↓；NH3吸收入血↑",
+      "B. NH4+随尿排出↑；NH3吸收入血↓",
+      "C. NH4+随尿排出↑；NH3吸收入血↑",
+      "D. NH4+随尿排出↓；NH3吸收入血↓",
+      "E. NH4+随尿排出正常；NH3吸收入血正常"
+    ],
+    "answer": "A",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 366
+  },
+  {
+    "question": "上消化道出血诱发肝性脑病的机制中，哪项是错误的",
+    "options": [
+      "A. 蛋白质分解，产氨增多",
+      "B. 肝细胞损伤加重",
+      "C. 脑代谢障碍加重",
+      "D. 血红蛋白减少",
+      "E. 有效循环血量减少"
+    ],
+    "answer": "D",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 367
+  },
+  {
+    "question": "上消化道出血诱发肝性脑病的最主要机制是",
+    "options": [
+      "A. 引起失血性休克",
+      "B. 肠道细菌作用下产氨增多",
+      "C. 使血中支链氨基酸增多",
+      "D. 血液苯乙氨和酪氨增加",
+      "E. 破坏血脑屏障，假性神经递质入脑"
+    ],
+    "answer": "B",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 368
+  },
+  {
+    "question": "下列哪项不是肝硬化腹水形成的重要因素（）",
+    "options": [
+      "A. 肝静脉回流受阻",
+      "B. 门静脉回流受阻",
+      "C. 血浆胶体渗透压下降",
+      "D. 抗利尿激素灭活减少",
+      "E. 有效循环血量增加"
+    ],
+    "answer": "E",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 369
+  },
+  {
+    "question": "下列哪项因素不会诱发肝性脑病",
+    "options": [
+      "A. 感染",
+      "B. 便秘",
+      "C. 消化道出血",
+      "D. 酸中毒",
+      "E. 应用利尿剂"
+    ],
+    "answer": "D",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 370
+  },
+  {
+    "question": "下列哪项在氨中毒的影响中属于ATP消耗过程",
+    "options": [
+      "A. 氨与α-酮戊二酸形成谷氨酸",
+      "B. 谷氨酸与氨结合成谷氨酰胺",
+      "C. 氨促进磷酸果糖激酶活性",
+      "D. 氨抑制丙酮酸氧化脱羧",
+      "E. 氨抑制γ-氨基丁酸转氨酶"
+    ],
+    "answer": "B",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 371
+  },
+  {
+    "question": "碱中毒诱发肝性脑病的主要机制是",
+    "options": [
+      "A. 血液中NH3↓，NH4+↑",
+      "B. 血液中NH3↑，NH4+↓",
+      "C. 血液中NH3↑，NH4+↑",
+      "D. 血液中NH3↓，NH4+↓",
+      "E. 血液中NH3早期↑，NH4+晚期↑"
+    ],
+    "answer": "B",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 372
+  },
+  {
+    "question": "一位慢性肝炎肝硬化有严重肝功能障碍的病人，长期应用利尿剂后易出现的酸碱平衡紊乱是",
+    "options": [
+      "A. 代谢性酸中毒",
+      "B. 呼吸性酸中毒",
+      "C. 呼吸性碱中毒",
+      "D. 代谢性碱中毒",
+      "E. 呼吸性碱中毒合并代谢性碱中毒"
+    ],
+    "answer": "E",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 373
+  },
+  {
+    "question": "下列哪项不是肝硬化腹水形成的重要因素",
+    "options": [
+      "A. 肝静脉回流受阻",
+      "B. 门静脉回流受阻",
+      "C. 血浆胶体渗透压下降",
+      "D. 抗利尿激素灭活减少",
+      "E. 有效循环血量增加"
+    ],
+    "answer": "E",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 374
+  },
+  {
+    "question": "碱中毒诱发肝性脑病发生是由于",
+    "options": [
+      "A. 鸟氨酸合成尿素障碍",
+      "B. 乙酰胆碱入脑增多",
+      "C. NH4+入脑增多",
+      "D. NH3入脑增多",
+      "E. 使氨基酸失衡"
+    ],
+    "answer": "D",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 375
+  },
+  {
+    "question": "下述哪种情况不属于引起肝性脑病的诱因",
+    "options": [
+      "A. 消化道出血",
+      "B. 高蛋白饮食",
+      "C. 进食较多糖类食物",
+      "D. 便秘",
+      "E. 短时间内大量放腹水"
+    ],
+    "answer": "C",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 376
+  },
+  {
+    "question": "严重肝病时控制蛋白饮食主要是为了",
+    "options": [
+      "A. 使病人减轻消化系统负担",
+      "B. 促进肝功能的恢复",
+      "C. 避免发生精神、神经症状",
+      "D. 减少肝-肾综合征发生的可能性",
+      "E. 与以上各方面都有关"
+    ],
+    "answer": "C",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 377
+  },
+  {
+    "question": "治疗肝性脑病的措施中下列哪一项是不妥当的？",
+    "options": [
+      "A. 静脉点滴谷氨酸钠",
+      "B. 补充葡萄糖",
+      "C. 给予碱性药物纠正酸中毒",
+      "D. 口服乳果糖",
+      "E. 给予左旋多巴"
+    ],
+    "answer": "C",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 378
+  },
+  {
+    "question": "能使脑内正常神经递质生成增加并能减轻假性神经递质毒性作用的药物是：",
+    "options": [
+      "A. 精氨酸",
+      "B. 谷氨酸",
+      "C. 天门冬氨酸",
+      "D. 左旋多巴",
+      "E. 乳果糖"
+    ],
+    "answer": "D",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 379
+  },
+  {
+    "question": "发生肝性脑病时，能使胃肠道内生成的氨吸收减少的方法是",
+    "options": [
+      "A. 促进尿液排出，降低血液尿素的浓度",
+      "B. 应用抗生素，使肠道细菌受抑制",
+      "C. 少进位食油腻食物，减少胆汁分泌",
+      "D. 减少蛋白质的摄入量",
+      "E. 口服乳果糖，提高肠内酸度，使pH<5"
+    ],
+    "answer": "E",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 380
+  },
+  {
+    "question": "严重肝病出现肠源性内毒素血症的原因不包括",
+    "options": [
+      "A. 肠吸收内毒素绕过肝脏直接入血",
+      "B. 枯否细胞功能受抑制",
+      "C. 肠粘膜屏障功能降低而吸收内毒素增多",
+      "D. 胆汁排出受阻使肠腔中内毒素增多",
+      "E. NO产生和释放减少"
+    ],
+    "answer": "E",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 381
+  },
+  {
+    "question": "关于肝性脑病不正确的是",
+    "options": [
+      "A. 病理生理基础有肝功能衰竭",
+      "B. 在严重肝病时血氨水平可升高",
+      "C. 在严重肝病时假性神经递质可增加",
+      "D. 在严重肝病时假性神经递质一定减少",
+      "E. 部分患者病理生理基础有门-体静脉之间侧支循环形成和（或）门-体静脉分流术"
+    ],
+    "answer": "D",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 382
+  },
+  {
+    "question": "肝功能障碍时代谢障碍不会表现出",
+    "options": [
+      "A. 低糖血症",
+      "B. 低蛋白血症",
+      "C. 低钾血症",
+      "D. 低钠血症",
+      "E. 低胰岛素血症"
+    ],
+    "answer": "E",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 383
+  },
+  {
+    "question": "肝功能障碍时容易出血的主要原因是",
+    "options": [
+      "A. 肝素产生增多",
+      "B. 凝血因子产生减少",
+      "C. 血小板产生减少",
+      "D. 毛细血管壁受损害",
+      "E. 纤溶酶产生增多"
+    ],
+    "answer": "B",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 384
+  },
+  {
+    "question": "由肝功能障碍本身引起出血和止血障碍最主要的原因是",
+    "options": [
+      "A. 血管壁结构出现异常",
+      "B. 血小板减少",
+      "C. 血小板粘附和聚集功能出现异常",
+      "D. 合成的凝血因子和抗凝血因子减少和功能异常",
+      "E. 与同时存在以上病理因素有关"
+    ],
+    "answer": "D",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 385
+  },
+  {
+    "question": "肝功能不全患者最常发生的酸碱平衡紊乱是",
+    "options": [
+      "A. 代谢性酸屮毒",
+      "B. 呼吸性酸中毒",
+      "C. 代谢性碱中毒",
+      "D. 呼吸性碱中毒",
+      "E. 混合性酸碱紊乱"
+    ],
+    "answer": "D",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 386
+  },
+  {
+    "question": "严重肝病时下列哪一种激素灭活不受影响？",
+    "options": [
+      "A. 雌激素",
+      "B. 胰岛素",
+      "C. 醛固酮",
+      "D. 甲状腺激素",
+      "E. 抗利尿激素"
+    ],
+    "answer": "D",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 387
+  },
+  {
+    "question": "严重肝病时出现生物转化增多的是",
+    "options": [
+      "A. 氨",
+      "B. 胺类",
+      "C. 酚类",
+      "D. γ-氨基丁酸",
+      "E. 以上都不是"
+    ],
+    "answer": "E",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 388
+  },
+  {
+    "question": "与肝性脑病基本概念要点不相符的是",
+    "options": [
+      "A. 存在急性或慢性肝脏疾病的现病史",
+      "B. 存在中枢神经系统组织学损伤的证据",
+      "C. 存在精神和/或神经功能异常的临床表现",
+      "D. 严重者出现昏迷",
+      "E. 肝功能改善时脑病可随之得到控制或恢复"
+    ],
+    "answer": "B",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 389
+  },
+  {
+    "question": "血氨增高对神经递质的影响应为下列哪一项 乙酰胆碱 谷氨酸 γ-氨基丁酸 谷氨酰胺",
+    "options": [
+      "A. ↓ ↑ 晚期↓ ↑",
+      "B. ↓ ↑ 早期↓ ↓",
+      "C. ↓ ↓ 晚期↑ ↑",
+      "D. ↑ ↓ 早期↑ ↓",
+      "E. ↓ ↓ 早期↑ ↑"
+    ],
+    "answer": "C",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 390
+  },
+  {
+    "question": "脑内氨明显增多使正常神经递质的生成平衡受影响时，与哪一种递质无关",
+    "options": [
+      "A. 谷氨酸",
+      "B. 谷氨酰胺",
+      "C. 乙酰胆碱",
+      "D. 去甲肾上腺素",
+      "E. γ-氨基丁酸"
+    ],
+    "answer": "D",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 391
+  },
+  {
+    "question": "假性神经递质的作用部位在",
+    "options": [
+      "A. 大脑皮质",
+      "B. 小脑",
+      "C. 丘脑",
+      "D. 间脑",
+      "E. 脑干网状结构"
+    ],
+    "answer": "E",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 392
+  },
+  {
+    "question": "肝性脑病患者血浆支链氨基酸降低主要是由于",
+    "options": [
+      "A. 肝对胰高血糖素和胰岛素灭活作用减弱",
+      "B. 肝对糖皮质激素灭活作用减弱",
+      "C. 肝对肾上腺素灭活作用减弱",
+      "D. 肝对甲状腺激素灭活作用减弱",
+      "E. 肝对甲状旁腺激素灭活作用减弱"
+    ],
+    "answer": "A",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 393
+  },
+  {
+    "question": "在“血浆氨基酸失衡学说”中，与血浆氨基酸失衡有关的激素变化是",
+    "options": [
+      "A. 血浆肾上腺素水平增高",
+      "B. 血浆糖皮质激素水平增高",
+      "C. 血浆胰高血糖素和胰岛素水平增高",
+      "D. 血浆醛固酮和抗利尿激素水平增高",
+      "E. 血浆生长激素水平增高"
+    ],
+    "answer": "C",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 394
+  },
+  {
+    "question": "在\"血浆氨基酸失衡学说\"中，引起胰高血糖素分泌增加的主要刺激因素是",
+    "options": [
+      "A. 高血氨",
+      "B. 高血糖",
+      "C. 低血糖",
+      "D. 高血钾",
+      "E. 低血钾"
+    ],
+    "answer": "A",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 395
+  },
+  {
+    "question": "肝性脑病时，芳香族氨基酸入脑增多是由于",
+    "options": [
+      "A. 血脑屏障破坏",
+      "B. 血脑屏障的中性氨基酸载体增多",
+      "C. 血液中支链氨基酸与芳香族氨基酸的比值明显降低",
+      "D. 血液中支链氨基酸与芳香族氨基酸的比值明显增高",
+      "E. 脑内谷氨酸减少"
+    ],
+    "answer": "C",
+    "type": "A1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 396
+  },
+  {
+    "question": "在肝性脑病时，下列哪一项与短链脂肪酸的毒性作用无关",
+    "options": [
+      "A. 抑制氧化磷酸化反应",
+      "B. 干扰神经后电位",
+      "C. 增强氨的毒性反应",
+      "D. 对抗去甲肾上腺素的作用",
+      "E. 产生中枢神经系统镇静作用"
+    ],
+    "answer": "D",
+    "type": "A1型题",
+    "difficulty": "较难",
+    "knowledge": "了解",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 397
+  },
+  {
+    "question": "蛋氨酸在肝性脑病发病中的作用是",
+    "options": [
+      "A. 促进假性神经递质合成",
+      "B. 直接抑制中枢神经系统",
+      "C. 促进芳香族氨基酸入脑",
+      "D. 转变成甲硫醇",
+      "E. 转变成假性神经递质"
+    ],
+    "answer": "D",
+    "type": "A1型题",
+    "difficulty": "较难",
+    "knowledge": "了解",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 398
+  },
+  {
+    "question": "下述哪一种不属于内源性肝性脑病的临床表现特征",
+    "options": [
+      "A. 发病无明显诱因",
+      "B. 大多在以往无肝性脑病发作史",
+      "C. 患者血氨明显增高",
+      "D. 发病急，进展迅速",
+      "E. 病情危重，主要表现为昏迷，死亡率高"
+    ],
+    "answer": "C",
+    "type": "A1型题",
+    "difficulty": "较难",
+    "knowledge": "了解",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 399
+  },
+  {
+    "question": "关于外源性肝性脑病的临床表现特点，哪一种说法是错误的？",
+    "options": [
+      "A. 通常无诱因",
+      "B. 精神、神经症状严重程度可有明显不同",
+      "C. 多数患者血氨可高于正常",
+      "D. 可伴有肝肾综合征的临床表现",
+      "E. 反复发作史"
+    ],
+    "answer": "A",
+    "type": "A1型题",
+    "difficulty": "较难",
+    "knowledge": "了解",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 400
+  },
+  {
+    "question": "治疗肝性脑病常用药物中应除外",
+    "options": [
+      "A. 新酶素",
+      "B. 乳果糖",
+      "C. 谷氨酸",
+      "D. 左旋多巴",
+      "E. 多巴胺"
+    ],
+    "answer": "E",
+    "type": "A1型题",
+    "difficulty": "较难",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 401
+  },
+  {
+    "question": "血氨升高抑制丙酮酸氧化脱羧过程的直接结果是",
+    "options": [
+      "A. 使γ-氨基丁酸增多",
+      "B. 使谷氨酸消耗增加",
+      "C. 使谷氨酰胺生成增多",
+      "D. 使乙酰胆碱生成减少",
+      "E. 以上都不对。"
+    ],
+    "answer": "D",
+    "type": "A1型题",
+    "difficulty": "较难",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 402
+  },
+  {
+    "question": "氨对神经细胞膜离子转运的影响是造成",
+    "options": [
+      "A. 细胞内钾增多",
+      "B. 细胞内钾缺乏",
+      "C. 细胞内钠增多",
+      "D. 细胞内钙减少",
+      "E. 细胞内钙增多"
+    ],
+    "answer": "B",
+    "type": "A1型题",
+    "difficulty": "较难",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 403
+  },
+  {
+    "question": "一位慢性肝炎肝硬化有严重肝功能障碍的病人，长期应用利尿剂后易出现的酸碱平衡紊乱是",
+    "options": [
+      "A. 代谢性酸中毒",
+      "B. 呼吸性酸中毒",
+      "C. 呼吸性碱中毒",
+      "D. 代谢性碱中毒",
+      "E. 呼吸性碱中毒合并代谢性碱中毒"
+    ],
+    "answer": "E",
+    "type": "A1型题",
+    "difficulty": "较难",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 404
+  },
+  {
+    "question": "氨对脑能量代谢的影响中，下列哪项使还原型辅酶I（NADH）消耗增多",
+    "options": [
+      "A. 氨与α-酮戊二酸生成谷氨酸",
+      "B. 谷氨酸与氨结合形成谷氨酰胺",
+      "C. 糖酵解增强",
+      "D. 丙酮酸氧化脱羧",
+      "E. 乙酰辅酶A与胆碱合成乙酰胆碱"
+    ],
+    "answer": "A",
+    "type": "A1型题",
+    "difficulty": "较难",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 405
+  },
+  {
+    "question": "正常人体内血氨主要来源为",
+    "options": [
+      "A. 血内尿素进入肠腔分解产氨",
+      "B. 肾小管上皮细胞产生氨",
+      "C. 蛋白质食物在肠道分解产氨",
+      "D. 人体组织蛋白质分解产氨",
+      "E. 肌肉活动产氨。"
+    ],
+    "answer": "A",
+    "type": "A1型题",
+    "difficulty": "较难",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 406
+  },
+  {
+    "question": "下述哪一因素不会使肝性脑病时脑对神经毒质敏感性增高",
+    "options": [
+      "A. 缺氧",
+      "B. 感染",
+      "C. 碱中毒",
+      "D. 镇静剂",
+      "E. 左旋多巴"
+    ],
+    "answer": "E",
+    "type": "A1型题",
+    "difficulty": "较难",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 407
+  },
+  {
+    "question": "酪氨酸代谢产物是",
+    "options": [
+      "A. γ-氨基丁酸",
+      "B. 苯乙醇胺",
+      "C. 酚",
+      "D. 硫醇",
+      "E. ５-羟色胺"
+    ],
+    "answer": "C",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "了解",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 408
+  },
+  {
+    "question": "蛋氨酸代谢产物是",
+    "options": [
+      "A. γ-氨基丁酸",
+      "B. 苯乙醇胺",
+      "C. 酚",
+      "D. 硫醇",
+      "E. ５-羟色胺"
+    ],
+    "answer": "D",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "了解",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 409
+  },
+  {
+    "question": "谷氨酸代谢产物是",
+    "options": [
+      "A. γ-氨基丁酸",
+      "B. 苯乙醇胺",
+      "C. 酚",
+      "D. 硫醇",
+      "E. ５-羟色胺"
+    ],
+    "answer": "A",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "了解",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 410
+  },
+  {
+    "question": "色氨酸代谢产物是",
+    "options": [
+      "A. γ-氨基丁酸",
+      "B. 苯乙醇胺",
+      "C. 酚",
+      "D. 硫醇",
+      "E. ５-羟色胺"
+    ],
+    "answer": "E",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "了解",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 411
+  },
+  {
+    "question": "色氨酸在肠道经细菌作用可产生",
+    "options": [
+      "A. γ-氨基丁酸",
+      "B. 苯乙醇胺",
+      "C. 酚",
+      "D. 硫醇",
+      "E. ５-羟色胺"
+    ],
+    "answer": "C",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "了解",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 412
+  },
+  {
+    "question": "蛋氨酸在肠道经细菌作用可产生",
+    "options": [
+      "A. γ-氨基丁酸",
+      "B. 苯乙醇胺",
+      "C. 酚",
+      "D. 硫醇",
+      "E. ５-羟色胺"
+    ],
+    "answer": "A",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "了解",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 413
+  },
+  {
+    "question": "苯丙氨酸在肠道经细菌作用可产生",
+    "options": [
+      "A. γ-氨基丁酸",
+      "B. 苯乙醇胺",
+      "C. 酚",
+      "D. 硫醇",
+      "E. ５-羟色胺"
+    ],
+    "answer": "E",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "了解",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 414
+  },
+  {
+    "question": "毒蛇咬伤时可引起",
+    "options": [
+      "A. 红细胞被自身抗体破坏",
+      "B. 脾功能亢进使红细胞破坏",
+      "C. 破坏红细胞",
+      "D. 红细胞膜遗传缺陷",
+      "E. 红细胞膜磷脂被水解"
+    ],
+    "answer": "E",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "熟悉",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 415
+  },
+  {
+    "question": "苯胺中毒可引起",
+    "options": [
+      "A. 红细胞被自身抗体破坏",
+      "B. 脾功能亢进使红细胞破坏",
+      "C. 破坏红细胞",
+      "D. 红细胞膜遗传缺陷",
+      "E. 红细胞膜磷脂被水解"
+    ],
+    "answer": "C",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "熟悉",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 416
+  },
+  {
+    "question": "病毒性肝炎时",
+    "options": [
+      "A. 红细胞被自身抗体破坏",
+      "B. 脾功能亢进使红细胞破坏",
+      "C. 破坏红细胞",
+      "D. 红细胞膜遗传缺陷",
+      "E. 红细胞膜磷脂被水解"
+    ],
+    "answer": "B",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "熟悉",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 417
+  },
+  {
+    "question": "异型输血可引起",
+    "options": [
+      "A. 红细胞被自身抗体破坏",
+      "B. 脾功能亢进使红细胞破坏",
+      "C. 破坏红细胞",
+      "D. 红细胞膜遗传缺陷",
+      "E. 红细胞膜磷脂被水解"
+    ],
+    "answer": "E",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "熟悉",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 418
+  },
+  {
+    "question": "蚕豆病的发生是由于",
+    "options": [
+      "A. 红细胞被自身抗体破坏",
+      "B. 脾功能亢进使红细胞破坏",
+      "C. 破坏红细胞",
+      "D. 红细胞膜遗传缺陷",
+      "E. 红细胞膜磷脂被水解"
+    ],
+    "answer": "D",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "熟悉",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 419
+  },
+  {
+    "question": "毒蛇咬伤可导致",
+    "options": [
+      "A. 红细胞被自身抗体破坏",
+      "B. 脾功能亢进使红细胞破坏",
+      "C. 破坏红细胞",
+      "D. 红细胞膜遗传缺陷",
+      "E. 红细胞膜磷脂被水解"
+    ],
+    "answer": "B",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "熟悉",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 420
+  },
+  {
+    "question": "肝前非溶血性黄疸产生原因之一是",
+    "options": [
+      "A. 红细胞被自身抗体破坏",
+      "B. 脾功能亢进使红细胞破坏",
+      "C. 破坏红细胞",
+      "D. 红细胞膜遗传缺陷",
+      "E. 红细胞膜磷脂被水解"
+    ],
+    "answer": "B",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "熟悉",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 421
+  },
+  {
+    "question": "肝细胞性黄疸的引起原因之一是",
+    "options": [
+      "A. 红细胞被自身抗体破坏",
+      "B. 脾功能亢进使红细胞破坏",
+      "C. 破坏红细胞",
+      "D. 红细胞膜遗传缺陷",
+      "E. 红细胞膜磷脂被水解"
+    ],
+    "answer": "D",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "熟悉",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 422
+  },
+  {
+    "question": "阻塞性黄疸产生的原因之一是",
+    "options": [
+      "A. 红细胞被自身抗体破坏",
+      "B. 脾功能亢进使红细胞破坏",
+      "C. 破坏红细胞",
+      "D. 红细胞膜遗传缺陷",
+      "E. 红细胞膜磷脂被水解"
+    ],
+    "answer": "E",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "熟悉",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 423
+  },
+  {
+    "question": "溶血性黄疸时",
+    "options": [
+      "A. 红细胞被自身抗体破坏",
+      "B. 脾功能亢进使红细胞破坏",
+      "C. 破坏红细胞",
+      "D. 红细胞膜遗传缺陷",
+      "E. 红细胞膜磷脂被水解"
+    ],
+    "answer": "A",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "熟悉",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 424
+  },
+  {
+    "question": "肝细胞性黄疸时",
+    "options": [
+      "A. 红细胞被自身抗体破坏",
+      "B. 脾功能亢进使红细胞破坏",
+      "C. 破坏红细胞",
+      "D. 红细胞膜遗传缺陷",
+      "E. 红细胞膜磷脂被水解"
+    ],
+    "answer": "B",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "熟悉",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 425
+  },
+  {
+    "question": "肝外阻塞性黄疸时",
+    "options": [
+      "A. 红细胞被自身抗体破坏",
+      "B. 脾功能亢进使红细胞破坏",
+      "C. 破坏红细胞",
+      "D. 红细胞膜遗传缺陷",
+      "E. 红细胞膜磷脂被水解"
+    ],
+    "answer": "E",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "熟悉",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 426
+  },
+  {
+    "question": "肝内胆汁淤积时",
+    "options": [
+      "A. 红细胞被自身抗体破坏",
+      "B. 脾功能亢进使红细胞破坏",
+      "C. 破坏红细胞",
+      "D. 红细胞膜遗传缺陷",
+      "E. 红细胞膜磷脂被水解"
+    ],
+    "answer": "D",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "熟悉",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 427
+  },
+  {
+    "question": "药物性黄疸时",
+    "options": [
+      "A. 红细胞被自身抗体破坏",
+      "B. 脾功能亢进使红细胞破坏",
+      "C. 破坏红细胞",
+      "D. 红细胞膜遗传缺陷",
+      "E. 红细胞膜磷脂被水解"
+    ],
+    "answer": "E",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "熟悉",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 428
+  },
+  {
+    "question": "Ｉ型Ｃrigle-Najjar综合症时",
+    "options": [
+      "A. 红细胞被自身抗体破坏",
+      "B. 脾功能亢进使红细胞破坏",
+      "C. 破坏红细胞",
+      "D. 红细胞膜遗传缺陷",
+      "E. 红细胞膜磷脂被水解"
+    ],
+    "answer": "D",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "熟悉",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 429
+  },
+  {
+    "question": "口服胆囊造影剂",
+    "options": [
+      "A. 红细胞被自身抗体破坏",
+      "B. 脾功能亢进使红细胞破坏",
+      "C. 破坏红细胞",
+      "D. 红细胞膜遗传缺陷",
+      "E. 红细胞膜磷脂被水解"
+    ],
+    "answer": "E",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "熟悉",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 430
+  },
+  {
+    "question": "新生儿生理性黄疸时",
+    "options": [
+      "A. 红细胞被自身抗体破坏",
+      "B. 脾功能亢进使红细胞破坏",
+      "C. 破坏红细胞",
+      "D. 红细胞膜遗传缺陷",
+      "E. 红细胞膜磷脂被水解"
+    ],
+    "answer": "D",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "熟悉",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 431
+  },
+  {
+    "question": "黄疸",
+    "options": [
+      "A. 红细胞被自身抗体破坏",
+      "B. 脾功能亢进使红细胞破坏",
+      "C. 破坏红细胞",
+      "D. 红细胞膜遗传缺陷",
+      "E. 红细胞膜磷脂被水解"
+    ],
+    "answer": "C",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "熟悉",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 432
+  },
+  {
+    "question": "隐性黄疸",
+    "options": [
+      "A. 红细胞被自身抗体破坏",
+      "B. 脾功能亢进使红细胞破坏",
+      "C. 破坏红细胞",
+      "D. 红细胞膜遗传缺陷",
+      "E. 红细胞膜磷脂被水解"
+    ],
+    "answer": "B",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "熟悉",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 433
+  },
+  {
+    "question": "高胆红素血症",
+    "options": [
+      "A. 红细胞被自身抗体破坏",
+      "B. 脾功能亢进使红细胞破坏",
+      "C. 破坏红细胞",
+      "D. 红细胞膜遗传缺陷",
+      "E. 红细胞膜磷脂被水解"
+    ],
+    "answer": "C",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "熟悉",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 434
+  },
+  {
+    "question": "急性传染性肝炎时",
+    "options": [
+      "A. 红细胞被自身抗体破坏",
+      "B. 脾功能亢进使红细胞破坏",
+      "C. 破坏红细胞",
+      "D. 红细胞膜遗传缺陷",
+      "E. 红细胞膜磷脂被水解"
+    ],
+    "answer": "E",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "熟悉",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 435
+  },
+  {
+    "question": "Lucey-Driscoll综合症时",
+    "options": [
+      "A. 红细胞被自身抗体破坏",
+      "B. 脾功能亢进使红细胞破坏",
+      "C. 破坏红细胞",
+      "D. 红细胞膜遗传缺陷",
+      "E. 红细胞膜磷脂被水解"
+    ],
+    "answer": "C",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "熟悉",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 436
+  },
+  {
+    "question": "新生儿生理性黄疸时",
+    "options": [
+      "A. 红细胞被自身抗体破坏",
+      "B. 脾功能亢进使红细胞破坏",
+      "C. 破坏红细胞",
+      "D. 红细胞膜遗传缺陷",
+      "E. 红细胞膜磷脂被水解"
+    ],
+    "answer": "D",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "熟悉",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 437
+  },
+  {
+    "question": "Ｃrigler-Najjar综合症时",
+    "options": [
+      "A. 红细胞被自身抗体破坏",
+      "B. 脾功能亢进使红细胞破坏",
+      "C. 破坏红细胞",
+      "D. 红细胞膜遗传缺陷",
+      "E. 红细胞膜磷脂被水解"
+    ],
+    "answer": "B",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "熟悉",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 438
+  },
+  {
+    "question": "促进尿素合成的药物是",
+    "options": [
+      "A. 左旋多巴",
+      "B. 谷氨酸",
+      "C. 精氨酸",
+      "D. 新霉素",
+      "E. 制霉菌素"
+    ],
+    "answer": "C",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 439
+  },
+  {
+    "question": "有清除血氨的作用的药是",
+    "options": [
+      "A. 左旋多巴",
+      "B. 谷氨酸",
+      "C. 精氨酸",
+      "D. 新霉素",
+      "E. 制霉菌素"
+    ],
+    "answer": "B",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 440
+  },
+  {
+    "question": "减少肠道氨产生的药是",
+    "options": [
+      "A. 左旋多巴",
+      "B. 谷氨酸",
+      "C. 精氨酸",
+      "D. 新霉素",
+      "E. 制霉菌素"
+    ],
+    "answer": "D",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 441
+  },
+  {
+    "question": "肝性脑病时血氨浓度升高可用",
+    "options": [
+      "A. 左旋多巴",
+      "B. 谷氨酸",
+      "C. 精氨酸",
+      "D. 新霉素",
+      "E. 制霉菌素"
+    ],
+    "answer": "C",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 442
+  },
+  {
+    "question": "肝性脑病时苯乙醇胺增高时可用",
+    "options": [
+      "A. 左旋多巴",
+      "B. 谷氨酸",
+      "C. 精氨酸",
+      "D. 新霉素",
+      "E. 制霉菌素"
+    ],
+    "answer": "A",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 443
+  },
+  {
+    "question": "肝性脑病时有羟苯乙醇胺增高时可用",
+    "options": [
+      "A. 左旋多巴",
+      "B. 谷氨酸",
+      "C. 精氨酸",
+      "D. 新霉素",
+      "E. 制霉菌素"
+    ],
+    "answer": "A",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 444
+  },
+  {
+    "question": "取代去甲肾上腺素的是",
+    "options": [
+      "A. 左旋多巴",
+      "B. 谷氨酸",
+      "C. 精氨酸",
+      "D. 新霉素",
+      "E. 制霉菌素"
+    ],
+    "answer": "B",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 445
+  },
+  {
+    "question": "干扰脑能量代谢的是",
+    "options": [
+      "A. 左旋多巴",
+      "B. 谷氨酸",
+      "C. 精氨酸",
+      "D. 新霉素",
+      "E. 制霉菌素"
+    ],
+    "answer": "A",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 446
+  },
+  {
+    "question": "阻碍正常神经递质生成的是",
+    "options": [
+      "A. 左旋多巴",
+      "B. 谷氨酸",
+      "C. 精氨酸",
+      "D. 新霉素",
+      "E. 制霉菌素"
+    ],
+    "answer": "C",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 447
+  },
+  {
+    "question": "在中枢神经系统内，属于抑制性神经递质的是",
+    "options": [
+      "A. 左旋多巴",
+      "B. 谷氨酸",
+      "C. 精氨酸",
+      "D. 新霉素",
+      "E. 制霉菌素"
+    ],
+    "answer": "E",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 448
+  },
+  {
+    "question": "肝性脑病发生意识障碍与假性神经递质取代何种真性神经递质有关",
+    "options": [
+      "A. 左旋多巴",
+      "B. 谷氨酸",
+      "C. 精氨酸",
+      "D. 新霉素",
+      "E. 制霉菌素"
+    ],
+    "answer": "C",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 449
+  },
+  {
+    "question": "不属于中枢神经系统中的真性神经递质的是",
+    "options": [
+      "A. 左旋多巴",
+      "B. 谷氨酸",
+      "C. 精氨酸",
+      "D. 新霉素",
+      "E. 制霉菌素"
+    ],
+    "answer": "D",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 450
+  },
+  {
+    "question": "清除血中芳香族氨基酸的主要器官组织是",
+    "options": [
+      "A. 左旋多巴",
+      "B. 谷氨酸",
+      "C. 精氨酸",
+      "D. 新霉素",
+      "E. 制霉菌素"
+    ],
+    "answer": "C",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 451
+  },
+  {
+    "question": "清除血中支链氨基酸的主要器官组织是",
+    "options": [
+      "A. 左旋多巴",
+      "B. 谷氨酸",
+      "C. 精氨酸",
+      "D. 新霉素",
+      "E. 制霉菌素"
+    ],
+    "answer": "A",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 452
+  },
+  {
+    "question": "清除血液中硫醇的主要器官组织是",
+    "options": [
+      "A. 左旋多巴",
+      "B. 谷氨酸",
+      "C. 精氨酸",
+      "D. 新霉素",
+      "E. 制霉菌素"
+    ],
+    "answer": "C",
+    "type": "B1型题",
+    "difficulty": "简单",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 453
+  },
+  {
+    "question": "高血氨导致血浆氨基酸失衡的机制是",
+    "options": [
+      "A. 氨与α-酮戊二酸结合生成谷氨酸使α-酮戊二酸减少",
+      "B. 氨与谷氨酸结合生成谷氨酰胺",
+      "C. 氨抑制丙酮酸脱羧酶活性使乙酰CoA生成减少",
+      "D. 氨抑制γ-氨基丁酸转氨酶的活性",
+      "E. 高血氨刺激肝功能障碍患者胰高血糖素分泌增多"
+    ],
+    "answer": "E",
+    "type": "B1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 454
+  },
+  {
+    "question": "肝性脑病时脑内抑制性神经递质谷氨酰胺增多是由于",
+    "options": [
+      "A. 氨与α-酮戊二酸结合生成谷氨酸使α-酮戊二酸减少",
+      "B. 氨与谷氨酸结合生成谷氨酰胺",
+      "C. 氨抑制丙酮酸脱羧酶活性使乙酰CoA生成减少",
+      "D. 氨抑制γ-氨基丁酸转氨酶的活性",
+      "E. 高血氨刺激肝功能障碍患者胰高血糖素分泌增多"
+    ],
+    "answer": "B",
+    "type": "B1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 455
+  },
+  {
+    "question": "肝性脑病时脑内兴奋性神经递质乙酰胆碱减少是由于",
+    "options": [
+      "A. 氨与α-酮戊二酸结合生成谷氨酸使α-酮戊二酸减少",
+      "B. 氨与谷氨酸结合生成谷氨酰胺",
+      "C. 氨抑制丙酮酸脱羧酶活性使乙酰CoA生成减少",
+      "D. 氨抑制γ-氨基丁酸转氨酶的活性",
+      "E. 高血氨刺激肝功能障碍患者胰高血糖素分泌增多"
+    ],
+    "answer": "C",
+    "type": "B1型题",
+    "difficulty": "中等",
+    "knowledge": "掌握",
+    "subject": "病理生理学",
+    "chapter": "肝功能不全",
+    "analysis": "",
+    "id": 456
   }
 ]
